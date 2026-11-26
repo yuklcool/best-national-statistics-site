@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="中数观象（ChinaStat Atlas）— 中国国民经济与社会发展公开统计观测门户，涵盖宏观经济、人口、就业收入、物价、贸易、财政、能源环境、科教卫生与省级对比。">
+  <title>中数观象 · 中国国民经济与社会发展统计门户</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAANElEQVR4nGNkWLqLgYGBgYmBgeE/C04M1YAXw3TQNB0tD0P0M9I3G4wGQz11DA3H0WAAAwA2wQf5o9T3GgAAAABJRU5ErkJggg==">
+  <link rel="stylesheet" href="styles/portal.css">
+</head>
+<body>
+  <a class="skip-link" href="#app-main">跳至主要内容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-band">
+    <div class="header-top">
+      <a class="brand-link" href="#/" aria-label="中数观象首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="37" height="37" rx="7" fill="#1b3a63" stroke="#d97706" stroke-width="2" />
+          <rect x="8" y="21" width="5" height="11" rx="1" fill="#e2e8f0" />
+          <rect x="17.5" y="15" width="5" height="17" rx="1" fill="#f59e0b" />
+          <rect x="27" y="9" width="5" height="23" rx="1" fill="#38bdf8" />
+          <path d="M8 15 L19.5 11 L30 7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">中数观象</span>
+          <span class="brand-sub">中国国民统计公开观测门户 · ChinaStat Atlas</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+        <span>栏目</span>
+      </button>
+
+      <div class="header-tools">
+        <div class="search-box" id="global-search-box">
+          <label class="sr-only" for="global-search-input">搜索统计指标或专题</label>
+          <div class="search-input-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+            </svg>
+            <input
+              id="global-search-input"
+              class="search-input"
+              type="search"
+              placeholder="搜索指标（如 GDP、人口、CPI、广东、研发）…"
+              autocomplete="off"
+              aria-autocomplete="list"
+              aria-controls="global-search-results"
+            >
+          </div>
+          <div id="global-search-results" class="search-results" role="listbox" aria-label="指标搜索结果"></div>
+        </div>
+
+        <span class="edition-pill" title="统计数据涵盖 2019–2024 年官方公报发布值">
+          <span class="edition-dot" aria-hidden="true"></span>
+          <span>2019–2024 年度公报数据</span>
+        </span>
+      </div>
+    </div>
+    </div>
+
+    <nav class="site-nav-bar" id="primary-nav" aria-label="统计专题导航">
+      <div class="nav-inner">
+        <ul class="nav-list" id="nav-list"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app-main" class="page-main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">中数观象 · ChinaStat Atlas</div>
+        <div>全部统计数值均整理自国家统计局、财政部、海关总署、生态环境部、教育部及各省市统计局公开统计公报（2019–2024 年），独立编排展示，离线完整运行。</div>
+      </div>
+      <div class="footer-links" aria-label="快速直达">
+        <a href="#/">首页总览</a>
+        <a href="#/topic/economy">宏观经济</a>
+        <a href="#/topic/population">人口发展</a>
+        <a href="#/topic/trade">对外贸易</a>
+        <a href="#/regions">地区对比</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

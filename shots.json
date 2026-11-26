@@ -1,0 +1,22 @@
+[
+  {
+    "file": "01-overview-desktop.jpg",
+    "path": "#/",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "02-economy-desktop.jpg",
+    "path": "#/topic/economy",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "03-regions-desktop.jpg",
+    "path": "#/regions",
+    "viewport": { "width": 1280, "height": 800 }
+  },
+  {
+    "file": "04-mobile-overview.jpg",
+    "path": "#/",
+    "viewport": { "width": 390, "height": 844 }
+  }
+]
